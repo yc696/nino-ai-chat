@@ -3,9 +3,11 @@
     "show_memory": true,
     "left_image": "http://127.0.0.1:5000/static/theme-img.webp",
     "first_use": "true",
-    "model_base_url": "https://api.deepseek.com",
+    "model_base_url": "https://api.aiywy.cn",
     "reasoner_model": "deepseek-reasoner",
     "common_model": "deepseek-chat",
+    "vision_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "vision_model": "qwen3-vl-8b-instruct",
     "login_password": "",
     "theme_color": "FFDDE4"
 }

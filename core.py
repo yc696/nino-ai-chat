@@ -45,10 +45,10 @@ def get_vision_ai(img_base, prompt) -> str:
     '''
     client = OpenAI(
         api_key  = data.load_data()['env']['vision_api_key'],
-        base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        base_url = data.load_data()['config']['vision_base_url'],
     )
     completion = client.chat.completions.create(
-        model="qwen3-vl-8b-instruct",
+        model=data.load_data()['config']['vision_model'],
         messages=[{
                 "role": "user",
                 "content": [
